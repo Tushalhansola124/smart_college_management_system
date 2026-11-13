@@ -11,7 +11,11 @@ import {
   SidebarHeader,
   SidebarRail,
 } from "@/components/ui/sidebar"
+<<<<<<< HEAD
 import { BookA, BookCheck, BookOpen, BuildingComplex, CalendarDays, ClipboardCheck, ContactRound, GalleryVerticalEndIcon, GraduationCap, HomeIcon, NotebookDot, UsersIcon } from "lucide-react"
+=======
+import { BookA, BookCheck, BookOpen, BuildingComplex, CalendarDays, ContactRound, GalleryVerticalEndIcon, GraduationCap, HomeIcon, NotebookDot, UsersIcon } from "lucide-react"
+>>>>>>> f41bbaed765fbaea741dcff8267b18f00f963256
 
 // This is sample data.
 const data = {
@@ -91,11 +95,14 @@ const data = {
   title: "Class Section",
   url: "/class-section",
   icon: <GraduationCap className="h-5 w-5" />,
+<<<<<<< HEAD
 },
 {
   title: "Attendance",
   url: "/attendance",
   icon: <ClipboardCheck className="h-5 w-5" />,
+=======
+>>>>>>> f41bbaed765fbaea741dcff8267b18f00f963256
 }
   ],
 }

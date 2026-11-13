@@ -157,6 +157,7 @@
   html {
     @apply font-sans;
   }
+<<<<<<< HEAD
 }
 
 @layer utilities {
@@ -172,4 +173,6 @@ body {
   font-family: var(--font-manrope), sans-serif;
   font-feature-settings: "cv11", "ss01";
   -webkit-font-smoothing: antialiased;
+=======
+>>>>>>> f41bbaed765fbaea741dcff8267b18f00f963256
 }

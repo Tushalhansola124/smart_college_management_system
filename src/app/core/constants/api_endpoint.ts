@@ -105,6 +105,7 @@ assignment:{
   softDelete:"/api/assignments/",
   getDeleted:"/api/assignments/deleted",
   restore:"/api/assignments/",
+<<<<<<< HEAD
 },
 attendance: {
   getAll: "/api/attendance",
@@ -127,4 +128,7 @@ dashboard: {
   facultyAnalytics: "/api/dashboard/faculty",
   studentReport: "/api/dashboard/student-report",
 },
+=======
+}
+>>>>>>> f41bbaed765fbaea741dcff8267b18f00f963256
 };

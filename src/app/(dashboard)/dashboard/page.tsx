@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 "use client";
 
 import { useEffect, useState } from "react";
@@ -358,3 +359,14 @@ export default function SuperAdminDashboardPage() {
     </div>
   );
 }
+=======
+import React from 'react'
+
+const page = () => {
+  return (
+    <div>page</div>
+  )
+}
+
+export default page
+>>>>>>> f41bbaed765fbaea741dcff8267b18f00f963256
