@@ -235,3 +235,108 @@ export const GetSuperAdminDashboardAnalytics =
       );
     }
   };
+// ===============================
+// ROLE DASHBOARD RESPONSE
+// ===============================
+
+export interface IRoleDashboardResponse<T = Record<string, unknown>> {
+  success: boolean;
+  status: string;
+  message: string;
+  data: T;
+}
+
+// ===============================
+// PRINCIPAL DASHBOARD
+// ===============================
+
+export interface IPrincipalDashboard {
+  [key: string]: unknown;
+}
+
+// ===============================
+// HOD DASHBOARD
+// ===============================
+
+export interface IHODDashboard {
+  [key: string]: unknown;
+}
+
+// ===============================
+// FACULTY DASHBOARD
+// ===============================
+
+export interface IFacultyDashboard {
+  [key: string]: unknown;
+}
+
+// ===============================
+// STUDENT DASHBOARD
+// ===============================
+
+export interface IStudentDashboard {
+  [key: string]: unknown;
+}
+
+// ===============================
+// COMMON API CALL
+// ===============================
+
+const getDashboardAnalytics = async <T,>(
+  endpoint: string
+): Promise<IRoleDashboardResponse<T>> => {
+  try {
+    const headers = await getAuthHeaders();
+
+    const response = await axiosInstance.get<IRoleDashboardResponse<T>>(
+      endpoint,
+      { headers }
+    );
+
+    return response.data;
+  } catch (error) {
+    throw new Error(
+      getErrorMessage(error, "Failed to fetch dashboard analytics.")
+    );
+  }
+};
+
+// ===============================
+// PRINCIPAL
+// ===============================
+
+export const GetPrincipalDashboardAnalytics = async () => {
+  return getDashboardAnalytics<IPrincipalDashboard>(
+    API_ENDPOINTS.dashboard.principalAnalytics
+  );
+};
+
+// ===============================
+// HOD
+// ===============================
+
+export const GetHODDashboardAnalytics = async () => {
+  return getDashboardAnalytics<IHODDashboard>(
+    API_ENDPOINTS.dashboard.hodAnalytics
+  );
+};
+
+// ===============================
+// FACULTY
+// ===============================
+
+export const GetFacultyDashboardAnalytics = async () => {
+  return getDashboardAnalytics<IFacultyDashboard>(
+    API_ENDPOINTS.dashboard.facultyAnalytics
+  );
+};
+
+// ===============================
+// STUDENT
+// ===============================
+
+export const GetStudentDashboardAnalytics = async () => {
+  return getDashboardAnalytics<IStudentDashboard>(
+    API_ENDPOINTS.dashboard.studentAnalytics
+  );
+};

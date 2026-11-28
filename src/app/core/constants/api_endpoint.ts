@@ -126,7 +126,7 @@ dashboard: {
   principalAnalytics: "/api/principal/dashboard/analytics",
   hodAnalytics: "/api/hod/dashboard/analytics",
   facultyAnalytics: "/api/dashboard/faculty",
-  studentReport: "/api/dashboard/student-report",
+  studentAnalytics: "/api/dashboard/student-report",
 },
 
 }
